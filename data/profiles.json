@@ -1,65 +1,59 @@
 [
   {
     "name": "Audrey Mengue",
-    "bio": "Full Stack Developer passionate about open-source.",
-    "skills": ["JavaScript", "Flutter"],
+    "bio": "I specialize in FrontEnd, Cloud and a curious about everything fullstack(React and node).",
+    "skills": [" JavaScript, TypeScript, ReactJS, NextJS, Ghost CMS, HandlebarsJS, Azure"],
     "github": "https://github.com/audreymengue",
     "image": "https://avatars.githubusercontent.com/u/51542962?v=4"
   },
   {
-    "name": "Souleymane DIALLO",
-    "bio": "Software Engineer, an IT enthusiaste.",
-    "skills": ["JavaScript", "TypeScript", "React.js", "MySQL", "Docker"],
-    "github": "https://github.com/diallosouleymane",
-    "image": "https://avatars.githubusercontent.com/u/102539941?v=4"
+    "name": "joseph Bibang",
+    "bio": " Informaticien et développeur full-stack avec une expertise avérée en Angular, Laravel, et la gestion de projets complexes à fort impact.",
+    "skills": ["JavaScript", "TypeScript", "React.js", "", "Docker"],
+    "github": "https://github.com/bibangjoseph",
+    "image": "https://avatars.githubusercontent.com/u/20001804?v=4"
   },
   {
-    "name": "Mouhammad Ndour",
-    "bio": "Full Stack Developer & UX/UI Designer.",
-    "skills": ["Laravel", "Angular", "Vue.js", "Figma"],
-    "github": "https://github.com/ndourmouhammad",
-    "image": "https://avatars.githubusercontent.com/u/123220695?v=4"
+    "name": "Louis Martin",
+    "bio": "Sofware Engineer.",
+    "skills": ["Java", "TypeScript", "Docker", "linux"],
+    "github": "https://github.com/lmlouis",
+    "image": "https://media.licdn.com/dms/image/v2/D4E03AQFz2LigmtKBmg/profile-displayphoto-crop_800_800/B4EZoBooEKHoAI-/0/1760964022154?e=1764806400&v=beta&t=sm7FTfVOOWR4iDuzOYS2lrsVKGY20fm-W-IVZouww-g"
   },
   {
-    "name": "Galsen DEV",
-    "bio": "Building the largest community of Senegalese developers 👩🏽‍💻🇸🇳",
-    "skills": ["JavaScript", "TypeScript"],
+    "name": "Romaric BANGA",
+    "bio": "Lead GDG Libreville | Spring Developer à l’ANINF | Associate Cloud Engineer Certification | Associate Android Developer 👩🏽‍💻.Ga",
+    "skills": ["Java", "python", "JHipster"],
     "github": "https://github.com/GalsenDev221",
-    "image": "https://avatars.githubusercontent.com/u/46088968?s=200&v=4"
+    "image": "https://media.licdn.com/dms/image/v2/D4E03AQF4lft4V5BY7g/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1671895752607?e=1764806400&v=beta&t=fvBfLEzTddZNmkIh33pQqhdD_ydSw4fusat-xawL7SE"
   },
   {
-    "name": "Mouhamed Diop",
-    "bio": "I'm a passionate Full Stack Developer from Senegal.",
+    "name": "Mida Idiata",
+    "bio": "I'm a passionate Developer from Gabon.",
     "skills": ["JavaScript", "Typescript"],
-    "github": "https://github.com/devdiop221",
-    "image": "https://avatars.githubusercontent.com/u/64200833?v=4"
+    "github": "https://github.com/midaidiata",
+    "image": "https://avatars.githubusercontent.com/u/171168437?v=4"
   },
   {
-    "name": "Ben Basse",
-    "bio": "Full Stack Developer, Testeur QA, Hacking enthousiast and DevOps.",
+    "name": "StevyMNS",
+    "bio": "je suis un developpeur junior en web & Mobile ",
     "skills": [
       "JavaScript",
       "Flutter",
-      "Php",
-      "Laravel",
-      "Symphony",
-      "React Js",
       "Angular",
-      "K8",
-      "HTML & CSS & SASS",
+      "HTML & CSS",
       "JAVA",
-      "Dart",
-      "Docker"
+      "Git"
     ],
-    "github": "https://github.com/benbasse",
-    "image": "https://avatars.githubusercontent.com/u/132558180?v=4"
+    "github": "https://github.com/StevyMNS",
+    "image": "https://avatars.githubusercontent.com/u/184664119?v=4"
   },
   {
-    "name": "Bouna Bin Abdallah Dramé",
-    "bio": "Full Stack Developer .",
+    "name": "Samuel Nkenke Eyebe",
+    "bio": "Developer .",
     "skills": ["Laravel", "Angular"],
-    "github": "https://github.com/BounAbdallah/",
-    "image": "https://avatars.githubusercontent.com/u/99214329?s=400&u=0b6e399a64a7bfbe5ef0c83750e5d2c44e0e2da2&v=4"
+    "github": "https://github.com/samnklcf",
+    "image": "https://avatars.githubusercontent.com/u/78751415?v=4"
   },
   {
     "name": "Gloire jb NNANG",
@@ -70,141 +64,148 @@
     "PHP", 
     "Docker",
     "Django",
-    "flutter"],
+    "flutter",
+    "React native",
+    "NodeJs",
+    "css & html",
+    "linux",
+    "java",
+    "C"
+  ],
+
     "github": "https://github.com/nnangassejb10",
-    "image": "https://avatars.githubusercontent.com/u/142307384?v=4"
+    "image": "https://media.licdn.com/dms/image/v2/D4E03AQE0UNk5A1voIg/profile-displayphoto-shrink_400_400/B4EZQXr0CsHAAk-/0/1735564158748?e=1764806400&v=beta&t=gOOGWkR--NhX6ue4_9AP8xNuiAKg5-e9H1rNnRHKrM0"
   },
   {
-    "name": "Salem Malick MOHAMED",
-    "bio": "I'm a Full Stack Developer and web design lover",
-    "skills": ["Angular", "Ionic", "Figma", "Laravel"],
-    "github": "https://github.com/saloum45",
-    "image": "https://avatars.githubusercontent.com/u/64892800?s=400&u=a9441957133ff4d4ef9a23384d9b2cba8d3441e8&v=4"
+    "name": "Aristide Mébodo",
+    "bio": "I'm a Full Stack Developer",
+    "skills": ["Typescript", "html & css", "Php"],
+    "github": "https://github.com/Marseven",
+    "image": "https://avatars.githubusercontent.com/u/18088746?v=4"
   },
   {
-    "name": "Mouhamedoune Fall",
-    "bio": "Full Stack Web and Mobile Developer, AI Enthusiast.",
-    "skills": ["Php", "JavaScript", "TypeScript", "Flutter", "C"],
-    "github": "https://github.com/pape-medoune",
-    "image": "https://avatars.githubusercontent.com/u/80828135?v=4"
+    "name": "Carole Estrellia MARIYA-ONDZAGHE",
+    "bio": "I'm developper",
+    "skills": ["Php", "JavaScript", "TypeScript"],
+    "github": "https://github.com/iam-cemo",
+    "image": "https://avatars.githubusercontent.com/u/211378520?v=4"
   },
   {
-    "name": "Alpha DIOP",
-    "bio": "I am a digital enthusiast based in Senegal 🇸🇳. Challenges are what I am passionate about 🐛.",
-    "skills": ["JavaScript", "TypeScript"],
-    "github": "https://github.com/alphajoop",
-    "image": "https://avatars.githubusercontent.com/u/90140491?v=4&size=64"
+    "name": "EbenEzer-MOMBO",
+    "bio": "Sofware engineer 🐛.",
+    "skills": ["JavaScript", "TypeScript","Dart"],
+    "github": "https://github.com/EbenEzer-MOMBO",
+    "image": "https://avatars.githubusercontent.com/u/120035192?v=4"
   },
   {
-    "name": "Moctar Mamadou BA",
-    "bio": "\uD83D\uDFE9 Javascript Developer - Front-End - React Native - Expo \uD83D\uDCF1|| React Developer \uD83C\uDF10.",
+    "name": "lascodev",
+    "bio": "I'am developper",
     "skills": [
       "JavaScript",
-      "Python",
-      "ReactJs",
-      "React Native",
-      "Expo",
+      "Php",
       "Wordpress",
       "Firebase"
     ],
-    "github": "https://github.com/bmaxtar",
-    "image": "https://avatars.githubusercontent.com/u/57157288?v=4"
+    "github": "https://github.com/lascodev",
+    "image": "https://avatars.githubusercontent.com/u/108063016?v=4"
   },
   {
-    "name": "Mahmoud BARRY",
-    "bio": "I'm a passionate Full Stack Developer from Senegal.",
-    "skills": ["JavaScript", "Typescript", "Dart", "Python"],
-    "github": "https://github.com/Mahmoud-Barry/",
-    "image": "https://avatars.githubusercontent.com/u/60197368?v=4"
+    "name": "Saterz",
+    "bio": "I'm Saterz, a young developer passionate about coding, tech, and AI.",
+    "skills": ["JavaScript",
+    "Html & css",
+    "Kotlin",
+    "C",
+    "Typescript", 
+    "Dart", 
+    "Python"],
+    "github": "https://github.com/Saterz",
+    "image": "https://avatars.githubusercontent.com/u/136126641?v=4"
   },
   {
-    "name": "El Hadji Malick Seck",
+    "name": "MeylandMan",
     "bio": "Full Stack Developer 👨🏾‍💻 | Open Source Enthusiast | Otaku ⛩️",
-    "skills": ["HTML", "CSS"],
-    "github": "https://github.com/takanome-dev",
-    "image": "https://avatars.githubusercontent.com/u/79809121?v=4"
+    "skills": ["HTML", "CSS","C++", "Java","C#"],
+    "github": "https://github.com/MeylandMan",
+    "image": "https://avatars.githubusercontent.com/u/125752061?v=4"
   },
   {
-    "name": "Asse Badiane",
+    "name": "stephydlb",
     "bio": "Full Stack Developer passionate about open-source and Programmation.",
-    "skills": ["JavaScript", "Python", "Java", "Flutter"],
-    "github": "https://github.com/asseBadiane",
-    "image": "https://avatars.githubusercontent.com/u/91501790?v=4"
+    "skills": ["JavaScript", "TypeScript", "HTML & CSS"],
+    "github": "https://github.com/stephydlb",
+    "image": "https://avatars.githubusercontent.com/u/111629805?v=4"
   },
   {
-    "name": "Mouhamadou Moustapha Diagne",
-    "bio": "I'm a passionate Full Stack Developer from Senegal.",
-    "skills": ["Java", "Typescript"],
-    "github": "https://github.com/Bakemono-san",
-    "image": "https://avatars.githubusercontent.com/u/82776147?v=4"
+    "name": "ONDO ABAGHE Rooly Marvin",
+    "bio": "I’m interested in every projects that entail Embedded Systems Design and Programming and Architecting complex Cloud Infrastructure (AWS Prefered)",
+    "skills": ["Python", "C", "Shell"],
+    "github": "https://github.com/LeeMarvin94",
+    "image": "https://avatars.githubusercontent.com/u/101655162?v=4"
   },
   {
-    "name": "Mamadou Sarr",
-    "bio": "I'm FullStack Developer from Senegal.",
-    "skills": ["JavaScript", "Typescript", "Python", "JAVA"],
-    "github": "https://github.com/mouhamed1296",
-    "image": "https://avatars.githubusercontent.com/u/60544454?v=4"
+    "name": "Bodri-Mbg1",
+    "bio": "I'm FullStack Developer from Gabon.",
+    "skills": ["Dart", "C++"],
+    "github": "https://github.com/Bodri-Mbg1",
+    "image": "https://avatars.githubusercontent.com/u/167522325?v=4"
   },
   {
-    "name": "Joseph aka Plynthiou",
-    "bio": "I am a developer confortable with PHP, Symfony, HTML, CSS and slightly know about Flutter.",
-    "skills": ["PHP/Symfony", "HTML & CSS", "Flutter"],
-    "github": "https://github.com/joe-pierre",
-    "image": "https://avatars.githubusercontent.com/u/72039609?v=4"
+    "name": "Gabin Moundziegou",
+    "bio": "Apres plusieurs projets de développement sur NodeJs ! je vous met en open source mon Quick start Node js.",
+    "skills": ["NodeJs", "HTML & CSS", "Js"],
+    "github": "https://github.com/Steeven1995",
+    "image": "https://avatars.githubusercontent.com/u/40131929?v=4"
   },
   {
-    "name": "KariSims",
-    "bio": "I'm a passionate Back-End Developer and Data science from DRC.",
-    "skills": ["Python", "JavaScript", "R"],
-    "github": "https://github.com/KariSims",
-    "image": "https://avatars.githubusercontent.com/u/64200833?v=4"
+    "name": "Dieu-donné",
+    "bio": "I'm a passionate Back-End Developer and Data science from Gabon.",
+    "skills": ["Python", "JavaScript"],
+    "github": "https://github.com/Dieudonne95",
+    "image": "https://avatars.githubusercontent.com/u/152850431?v=4"
   },
   {
-    "name": "Ndeye Siga Pouille",
-    "bio": "Full Stack Developer at Zone01 Dakar.",
-    "skills": ["Go", "JavaScript", "Rust"],
-    "github": "https://github.com/Seegah",
-    "image": "https://avatars.githubusercontent.com/u/96544622?v=4"
+    "name": "Fernand Mesange",
+    "bio": "Full Stack Developer at Gabon.",
+    "skills": ["Html & css", "JavaScript", "Php"],
+    "github": "https://github.com/fernandmesange",
+    "image": "https://avatars.githubusercontent.com/u/82608094?v=4"
   },
   {
     "name": "Abhijit",
-    "bio": "Full Stack Developer, open source enthusiast, loves to contribute to open source projects.",
+    "bio": "Exploring the intersection of Machine Learning, Cybersecurity, and Full-Stack Development",
     "skills": ["JavaScript", "React", "Node.js", "MongoDB", "Express"],
     "github": "https://github.com/Abhi8756",
     "image": "https://avatars.githubusercontent.com/u/140577178?v=4"
   },
   {
-    "name": "Elimane GNING",
-    "bio": " Full Stack Developer junior from Senegal.",
-    "skills": ["JavaScript", "Typescript", "laravel"],
-    "github": "https://github.com",
-    "image": "https://avatars.githubusercontent.com/u/162431334?v=4"
+    "name": "Regis Obiang",
+    "bio": " Developer from Gabon.",
+    "skills": [ "Python", "R"],
+    "github": "https://github.com/RegisOB",
+    "image": "https://avatars.githubusercontent.com/u/8060856?v=4"
   },
   {
-    "name": "Salif Diallo",
-    "bio": "Je suis un passionné du Foot et de l'Informatique",
-    "skills": ["PHP", "JavaScript", "Java"],
-    "github": "https://github.com/devdiop221",
-    "image": "https://avatars.githubusercontent.com/u/177202456?s=400&u=8314d16261fe14b078e27648d5465623dcb1bd01&v=4"
+    "name": "Clévie MAKOSSO",
+    "bio": "Je suis un passionné de l'Informatique",
+    "skills": ["PHP", "JavaScript"],
+    "github": "https://github.com/mmylanaaa",
+    "image": "https://avatars.githubusercontent.com/u/200111422?v=4"
   },
   {
-    "name": "Babacar Nguirane",
+    "name": "Nit Harley NGUEMBHYT",
     "bio": "Front-end dev && UI designer ",
-    "skills": ["JavaScript", "Angular"],
-    "github": "https://github.com/babs990",
-    "image": "https://avatars.githubusercontent.com/u/159585143?v=4"
+    "skills": ["JavaScript", "HTML & CSS"],
+    "github": "https://github.com/Nit-harley",
+    "image": "https://avatars.githubusercontent.com/u/142848079?v=4"
   },
   {
-    "name": "Gloire jb NNANG",
-    "bio": "Full Stack Developer passionate about open-source and Programmation.",
+    "name": "Haminatou Coulibaly",
+    "bio": "Developer from Gabon.",
     "skills": [
-    "JavaScript", 
-    "Python", 
-    "PHP", 
-    "Docker",
-    "Django",
-    "flutter"],
-    "github": "https://github.com/MameDiarraLayeDjite",
-    "image": " https://avatars.githubusercontent.com/u/202289714?v=4"
+    "R", 
+    "Python"],
+    "github": "https://github.com/haminatoucoulibaly",
+    "image": "https://avatars.githubusercontent.com/u/210665596?v=4"
   }
 ]
